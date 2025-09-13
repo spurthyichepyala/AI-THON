@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Wellness Monitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧘 Student Wellness Monitor</h1>
+    <form id="wellnessForm">
+      <input type="text" id="studentId" placeholder="Student ID" required />
+      <input type="number" id="mood" placeholder="Mood (1-10)" min="1" max="10" required />
+      <input type="number" id="stress" placeholder="Stress (1-10)" min="1" max="10" required />
+      <input type="number" id="sleep" placeholder="Sleep (hours)" min="0" max="24" required />
+      <input type="number" id="energy" placeholder="Energy (1-10)" min="1" max="10" required />
+      <textarea id="notes" placeholder="Notes (optional)"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+
+    <h2>📊 Check-in History</h2>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Student ID</th>
+          <th>Mood</th>
+          <th>Stress</th>
+          <th>Sleep</th>
+          <th>Energy</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Entries will appear here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
